@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b0b0d;
+  --fg: #e8e8f0;
+  --muted: #9aa0aa;
+  --brand-blue: #1E66F5;
+  --brand-orange: #F97316;
+}
+
+html, body { height: 100%; background: var(--bg); color: var(--fg); }
+a { color: var(--brand-blue); }
+.container { @apply mx-auto px-4 max-w-5xl; }
+.card { @apply rounded-xl border border-white/10 bg-white/5 backdrop-blur p-4; }
